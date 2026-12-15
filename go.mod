@@ -2,6 +2,8 @@ module github.com/EttoreCSenatore/atalaia
 
 go 1.27
 
+toolchain go1.27.5
+
 require (
 	github.com/miekg/dns v1.1.74
 	go.yaml.in/yaml/v3 v3.0.6
